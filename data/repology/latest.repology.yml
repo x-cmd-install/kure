@@ -7,6 +7,6 @@
   status: unique
   summary: CLI password manager with sessions
   maintainers:
-    - jamison@aur
+    - fallback-mnt-aur@repology
   licenses:
     - Apache-2.0
