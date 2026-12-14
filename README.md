@@ -14,11 +14,11 @@ x install kure
 
 ## Code insight
 
-Total: **14,616** lines of code across **144** files in the top 5 languages.
+Total: **14,841** lines of code across **144** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 14,385 | 619 | 2,909 | 127 |
+| Go | 14,610 | 651 | 2,945 | 127 |
 | Pan | 54 | 6 | 8 | 2 |
 | Protobuf | 46 | 4 | 13 | 4 |
 | Yaml | 44 | 15 | 11 | 5 |
@@ -32,7 +32,7 @@ Total: **14,616** lines of code across **144** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.3.0` (2025-11-02)
-- **Last commit**: 2026-09-01
+- **Last commit**: 2026-12-14
 - **Assets in release**: 28
 
 ## Popularity
@@ -41,18 +41,18 @@ Total: **14,616** lines of code across **144** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 29 · **Merged PRs**: 76 · **Open PRs**: 4 · **Closed issues**: 11 · **Open issues**: 0 · **Commits**: 405
+- **Releases**: 29 · **Merged PRs**: 77 · **Open PRs**: 4 · **Closed issues**: 11 · **Open issues**: 0 · **Commits**: 407
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 0 | 3 | 0 | 0 | 0 |
-| last60d | 2026-10-14 | 0 | 0 | 3 | 1 | 0 | 0 |
-| 90d | 2026-09-14 | 0 | 0 | 4 | 1 | 0 | 0 |
-| last180d | 2026-06-16 | 0 | 12 | 4 | 1 | 0 | 10 |
-| 360d | 2025-12-18 | 0 | 33 | 4 | 3 | 0 | 31 |
-| last720d | 2024-12-23 | 3 | 49 | 4 | 3 | 0 | 114 |
+| 30d | 2026-11-14 | 0 | 1 | 3 | 0 | 0 | 1 |
+| last60d | 2026-10-15 | 0 | 1 | 3 | 1 | 0 | 1 |
+| 90d | 2026-09-15 | 0 | 1 | 4 | 1 | 0 | 1 |
+| last180d | 2026-06-17 | 0 | 13 | 4 | 1 | 0 | 11 |
+| 360d | 2025-12-19 | 0 | 34 | 4 | 3 | 0 | 32 |
+| last720d | 2024-12-24 | 3 | 50 | 4 | 3 | 0 | 116 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for kure lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:21:29Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:10:34Z._
