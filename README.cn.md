@@ -2,7 +2,7 @@
 
 [English version](./README.md)
 
-CLI password manager with sessions
+Post-quantum secure CLI password manager with sessions
 
 [![x-cmd/install — kure Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/kure.svg?lang=zh)](https://x-cmd.com/install/kure)
 
@@ -47,12 +47,12 @@ x install kure
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 1 | 3 | 0 | 0 | 0 | 4 |
-| last60d | 2026-10-19 | 1 | 3 | 0 | 1 | 0 | 4 |
-| 90d | 2026-09-19 | 1 | 3 | 0 | 1 | 0 | 4 |
-| last180d | 2026-06-21 | 1 | 15 | 0 | 1 | 0 | 14 |
-| 360d | 2025-12-23 | 1 | 34 | 0 | 3 | 0 | 35 |
-| last720d | 2024-12-28 | 4 | 51 | 0 | 3 | 0 | 119 |
+| 30d | 2026-11-19 | 1 | 3 | 0 | 0 | 0 | 4 |
+| last60d | 2026-10-20 | 1 | 3 | 0 | 1 | 0 | 4 |
+| 90d | 2026-09-20 | 1 | 3 | 0 | 1 | 0 | 4 |
+| last180d | 2026-06-22 | 1 | 12 | 0 | 1 | 0 | 14 |
+| 360d | 2025-12-24 | 1 | 34 | 0 | 3 | 0 | 35 |
+| last720d | 2024-12-29 | 4 | 51 | 0 | 3 | 0 | 119 |
 
 ## Release 资产
 
@@ -94,4 +94,4 @@ kure 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261218.yml` · 2026-12-18T05:11:43Z._
+_数据快照: `data/card/261219.yml` · 2026-12-19T05:03:48Z._
